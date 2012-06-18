@@ -33,7 +33,7 @@ depending on what your browser best supports.
 Compiling and hacking the [demos] is a great way to learn by example. There will
 later be a [[tutorial|Tutorial]] for a gentle introduction to Flambe.
 
-_NOTE: Some of the demos require file parsing, which will throw a security error_
+_NOTE: Some of the demos require file parsing, which will throw a security error
 if loaded from file://. To properly test, you should load from a real web
 server. One way to do this is `python -m SimpleHTTPServer` then navigating
 to `localhost:8000/index.html`._
