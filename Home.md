@@ -1,8 +1,18 @@
 Flambe is a fast, expressive, and cross-platform engine for Flash and HTML5 games.
 
+## Demos
+
+[ [[images/space-date.png]] ](https://aduros.com/space-date)
+[ [[images/monster.png]] ](https://aduros.com/flambe/demos/monster)
+[ [[images/physics.png]] ](https://aduros.com/flambe/demos/physics)
+[ [[images/shooter.png]] ](https://aduros.com/flambe/demos/shooter)
+[ [[images/piratemark.png]] ](https://aduros.com/flambe/demos/piratemark)
+
+The source code for most of these samples and others are available in the [demo repository].
+
 ## Installing
 
-See the [installation guide|Installing].
+See the [[installation guide|Installation]].
 
 ## Features
 
@@ -20,5 +30,6 @@ Flambe does a few things very well:
 
 See the [issues page] to get a feel for Flambe's roadmap.
 
+[demo repository]: https://github.com/aduros/flambe-demos
 [Flump]: https://github.com/threerings/flump
 [issues page]: https://github.com/aduros/flambe/issues
