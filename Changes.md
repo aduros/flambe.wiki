@@ -1,7 +1,9 @@
 Be notified of new releases by joining the [mailing list].
 
 ### Flambe 1.1: Unreleased
-- Enable iOS compilation.
+- Replaced key codes with a key enum.
+- Mouse events in HTML behave more like Flash when dragging outside of the stage.
+- Enabled iOS compilation.
 - Android compilation fixes in Windows.
 - Python 3 support in wafl.
 
