@@ -1,6 +1,6 @@
 Be notified of new releases by joining the [mailing list].
 
-### Flambe 1.1: Unreleased
+### Flambe 1.1: Jul 2, 2012
 - Replaced key codes with a key enum.
 - Mouse events in HTML behave more like Flash when dragging outside of the stage.
 - Enabled iOS compilation.
