@@ -1,5 +1,8 @@
 Be notified of new releases by joining the [mailing list].
 
+### Flambe 1.2: Unreleased
+- Support for Web Audio API, in at least Chrome and (mobile) Safari.
+
 ### Flambe 1.1: Jul 2, 2012
 - Replaced key codes with a key enum.
 - Mouse events in HTML behave more like Flash when dragging outside of the stage.
