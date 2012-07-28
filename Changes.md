@@ -2,7 +2,8 @@ Be notified of new releases by joining the [mailing list].
 
 ### Flambe 1.2: Unreleased
 - **Haxe 2.10 or higher is now required.**
-- Support for Web Audio API, in at least Chrome and (mobile) Safari.
+- Added System.mouse, for access to mouse-specific features.
+- Support for Web Audio API, in at least Chrome, Safari and iOS 6.
 - Script.run() returns a Disposable that can be used to stop an action.
 
 ### Flambe 1.1: Jul 2, 2012
