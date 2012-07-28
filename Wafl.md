@@ -36,9 +36,13 @@ The call to `ctx(features="flambe"...)` builds the app, with possible options:
 
 - *flags*: Additional flags to pass directly to the Haxe compiler.
 
-## Android and iOS
+## Mobile Apps
 
-Android and iOS apps are packaged using Adobe AIR and use additional options:
+Android and iOS apps are packaged using Adobe AIR. Make sure `adt` from
+the [AIR SDK] is in your executable $PATH so Wafl can find it. The AIR
+SDK that comes with FlashDevelop is compatible with Flambe.
+
+Additional Wafl build options can be used for AIR apps:
 
 - *air_desc*: The location of your AIR [application descriptor], or
   etc/air-desc.xml by default.
@@ -49,6 +53,16 @@ Android and iOS apps are packaged using Adobe AIR and use additional options:
 
 - *air_password*: The password to the AIR certificate. The password to the
   default placeholder certificate is "samplePassword".
+
+### Android
+
+Add "android" to your wscript's platforms, and make sure `adb` from the
+[Android SDK] is in your executable $PATH.
+
+### iOS
+
+Add "ios" to your wscript's platforms. These additional build options
+can be used for iOS:
 
 - *ios_profile*: The location of the iOS provisioning profile to sign the
   application, or etc/ios.mobileprovision by default.
@@ -70,3 +84,5 @@ def build(ctx):
 
 [waf]: https://code.google.com/p/waf/
 [application descriptor]: http://help.adobe.com/en_US/air/build/WS5b3ccc516d4fbf351e63e3d118666ade46-7ff1.html
+[Android SDK]: http://developer.android.com/sdk/index.html
+[AIR SDK]: http://www.adobe.com/devnet/air/air-sdk-download.html
