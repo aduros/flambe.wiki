@@ -1,6 +1,6 @@
 Be notified of new releases by joining the [mailing list].
 
-### Flambe 1.2: Unreleased
+### Flambe 1.2: Jul 29, 2012
 - **Haxe 2.10 or higher is now required.**
 - Installing Flambe is even easier: The Android SDK is no longer required to develop for Android.
 - Added System.mouse, for access to mouse-specific features.
