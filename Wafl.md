@@ -56,8 +56,15 @@ Additional Wafl build options can be used for AIR apps:
 
 ### Android
 
-Add "android" to your wscript's platforms, and make sure `adb` from the
-[Android SDK] is in your executable $PATH.
+Add "android" to your wscript's platforms. Running `wafl install` will
+build, install and launch the app on a plugged in device. To view debug
+output, run `adb logcat`. `adb` is included in both the AIR and Android
+SDKs.
+
+Generally, the [Android SDK] isn't required as the AIR contains
+everything needed to develop for Android. On Linux, I found it necessary
+to setup the Android SDK and set $AIR_ANDROID_SDK_HOME rather than using
+the tools included in AIR.
 
 ### iOS
 
