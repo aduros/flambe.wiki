@@ -1,5 +1,8 @@
 Be notified of new releases by joining the [mailing list].
 
+### Flambe 1.3: Unreleased
+- Added System.touch, for handling multi-touch events.
+
 ### Flambe 1.2: Jul 29, 2012
 - **Haxe 2.10 or higher is now required.**
 - Installing Flambe is even easier: The Android SDK is no longer required to develop for Android.
