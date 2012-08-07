@@ -28,7 +28,8 @@ built from within FlashDevelop, or by running `wafl configure --debug` once,
 then `wafl install`. [[Wafl]] is Flambe's build tool.
 
 Then open a browser to deploy/web/index.html. The Flash or HTML5 build will run
-depending on what your browser best supports.
+depending on what your browser best supports. Note that to debug from within
+FlashDevelop, your browser needs the Flash [debug player].
 
 Compiling and hacking the [demos] is a great way to learn by example. There will
 later be a [[tutorial|Tutorial]] for a gentle introduction to Flambe.
@@ -40,4 +41,5 @@ to `localhost:8000/index.html`._
 
 [Haxe]: http://haxe.org/download
 [Python]: http://python.org/download
+[debug player]: http://www.adobe.com/support/flashplayer/downloads.html
 [demos]: https://github.com/aduros/flambe-demos
