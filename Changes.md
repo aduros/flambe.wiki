@@ -3,6 +3,7 @@ Be notified of new releases by joining the [mailing list].
 ### Flambe 1.3: Unreleased
 - Added System.touch, for handling multi-touch events.
 - Added fullscreen API to System.stage.
+- Added PointerEvent.stopPropagation().
 - Added lots more easing functions.
 - Support for bitmap font kerning.
 - API change: moved flambe.animation.Easing to flambe.animation.Ease.
