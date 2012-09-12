@@ -7,6 +7,7 @@ Be notified of new releases by joining the [mailing list].
 - Added lots more easing functions.
 - Support for bitmap font kerning.
 - API change: moved flambe.animation.Easing to flambe.animation.Ease.
+- *Flambe 1.3b*: Build fix for systems with spaces in their Haxe path.
 
 ### Flambe 1.2: Jul 29, 2012
 - **Haxe 2.10 or higher is now required.**
