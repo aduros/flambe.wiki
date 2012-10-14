@@ -1,5 +1,10 @@
 Frequently Asked Questions:
 
+**How do I _____ using Flambe?**
+
+Check out the [[Cookbook]], which lists some common tasks and best practices. The code samples in
+the [demo repository] might also be helpful.
+
 **How does the entity-component system work?**
 
 An entity is an object in a game. Entities don't do anything on their own,
@@ -31,3 +36,5 @@ is to use the compiler preprocessor: `#if flambe_air foo() #else bar() #end`
 will compile to foo() in AIR, and bar() in Flash and HTML5. The clean and
 scalable way is to add another build line to your wscript that compiles a
 different main class.
+
+[demo repository]: https://github.com/aduros/flambe-demos
