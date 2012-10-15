@@ -2,6 +2,16 @@ This article details how to perform some common tasks in Flambe.
 
 # Beginner
 
+## Customizing the embed page and size
+
+Flambe uses a [default page](https://github.com/aduros/flambe/blob/master/tools/embedder/index.html)
+to embed the game, if one isn't provided. You can provide one by copying that file to web/index.html
+in your project directory and customizing it.
+
+The size of the game stage is controlled with CSS. To always make the game a certain size, change
+the #content CSS sizing in the default embed page (and remove the media query that goes fullscreen
+on small screens).
+
 ## Displaying a preloader
 
 `System.loadAssetPack` returns a Promise. Its `progressChanged` signal can be listened on to show a
@@ -50,7 +60,7 @@ constructed, to load assets from other sources over the web.
 
 Place a `mysound.mp3` and `mysound.ogg` in one of your asset pack directories. Flambe will try to
 load the MP3 if the environment supports it, otherwise (such as in Firefox) the OGG will be loaded.
-Once you have the asset pack, this will play the sound.
+Once you have the asset pack, this will play the sound:
 
 ```js
     var playback = pack.loadSound("mysound").play(); // or loop()
