@@ -1,5 +1,12 @@
 Be notified of new releases by joining the [mailing list].
 
+### Flambe 1.4: Unreleased
+- Added transitions support to flambe.scene.Director.
+- Added flambe.SpeedAdjuster for slow motion effects.
+- Added flambe.util.PackageLog for more convenient logging.
+- Various stability and performance improvements.
+- API change: Sprite.visible and FillSprite.color are primitives instead of reactive Values.
+
 ### Flambe 1.3: Aug 27, 2012
 - Added System.touch, for handling multi-touch events.
 - Added fullscreen API to System.stage.
