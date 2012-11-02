@@ -1,5 +1,13 @@
 Be notified of new releases by joining the [mailing list].
 
+### Flambe 1.5: Unreleased
+- Switched to more robust pointer event handling. Adding a listener to a parent sprite will now
+  detect clicks on its children.
+- Added PointerEvent.target.
+- Added Sprite.pointerEnabled, getLocalMatrix(), and hitTest().
+- Support for skewing in Flump animations.
+- Minor memory and renderer optimizations.
+
 ### Flambe 1.4: Oct 23, 2012
 - Added transitions support to flambe.scene.Director.
 - Added flambe.SpeedAdjuster for slow motion effects.
