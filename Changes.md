@@ -5,8 +5,10 @@ Be notified of new releases by joining the [mailing list].
   detect clicks on its children.
 - Added PointerEvent.hit.
 - Added Sprite.pointerEnabled, getLocalMatrix(), hitTest(), and getBounds().
+- Added System.time.
 - Support for skewing in Flump animations.
-- Minor memory and renderer optimizations.
+- Memory and renderer optimizations.
+- API change: System.logger is now System.createLogger.
 
 ### Flambe 1.4: Oct 23, 2012
 - Added transitions support to flambe.scene.Director.
