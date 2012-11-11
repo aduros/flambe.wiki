@@ -1,6 +1,6 @@
 Be notified of new releases by joining the [mailing list].
 
-### Flambe 1.5: Unreleased
+### Flambe 1.5: Nov 10, 2012
 - Switched to more robust pointer event handling. Adding a listener to a parent sprite will now
   detect clicks on its children.
 - Added PointerEvent.hit.
