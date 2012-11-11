@@ -6,6 +6,8 @@ Be notified of new releases by joining the [mailing list].
 - Added PointerEvent.hit.
 - Added Sprite.pointerEnabled, getLocalMatrix(), hitTest(), and getBounds().
 - Added System.time.
+- Added a rendering inspector to help developers find bugs and performance issues. Press CTRL-I in
+  an HTML debug build to inspect a frame. See this [example output](https://share.aduros.com/_hUtIS1HFW_Wgbsu1MeYxw.html) from the Flump monster demo, showing all canvas calls and a screenshot after each draw call.
 - Support for skewing in Flump animations.
 - Memory and renderer optimizations.
 - API change: System.logger is now System.createLogger.
