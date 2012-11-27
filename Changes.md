@@ -1,5 +1,14 @@
 Be notified of new releases by joining the [mailing list].
 
+### Flambe 2.0: Unreleased
+- This release contains a few important breaking changes! See [[Migrating to Flambe 2.0]] for details.
+- Added Texture.graphics for drawing to a texture.
+- Added Texture.readPixels and writePixels for direct pixel access.
+- Increased minimum Flash version to 11, removed BitmapData renderer.
+- Many optimizations and improvements to the Stage3D renderer.
+- Added flambe.script.FirstOf, thanks Santiago V.
+- Added Keyboard.backButton.
+
 ### Flambe 1.5: Nov 10, 2012
 - Switched to more robust pointer event handling. Adding a listener to a parent sprite will now
   detect clicks on its children.
