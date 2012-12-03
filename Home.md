@@ -18,7 +18,7 @@ See the [[installation guide|Installation]].
 
 Flambe does a few things very well:
 
-- Really fast renderers for HTML5 canvas, Stage3D and BitmapData.
+- Really fast renderers for HTML5 canvas and Stage3D.
 - An intuitive asset loading system.
 - Support for both mouse and touch.
 - Excellent mobile web support.
@@ -28,7 +28,7 @@ Flambe does a few things very well:
 - Integration with Node.js for multiplayer games that need a server. Compile
   both the client and server from one codebase.
 
-See the [issues page] to get a feel for Flambe's roadmap.
+See the [issues page] to get a feel for Flambe's roadmap and report bugs.
 
 [demo repository]: https://github.com/aduros/flambe-demos
 [Flump]: https://github.com/threerings/flump
