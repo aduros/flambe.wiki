@@ -2,7 +2,7 @@ Be notified of new releases by joining the [mailing list].
 
 ### Flambe 2.0: Dec 2, 2012
 - **This release contains important breaking changes! See [[Migrating to Flambe 2.0]] for details.**
-- Added Texture.graphics for drawing to a texture.
+- Added Texture.graphics for drawing to a texture. Use System.createTexture() to create an empty texture.
 - Added Texture.readPixels and writePixels for direct pixel access.
 - Added flambe.script.FirstOf, thanks Santiago V.
 - Added Keyboard.backButton.
