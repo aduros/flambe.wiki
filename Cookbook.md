@@ -44,15 +44,15 @@ constructed, to load assets from other sources over the web.
     var manifest = new Manifest();
 
     // The asset's type is inferred from the URL's file extension
-    manifest.add("logo.png", "https://raw.github.com/aduros/flambe/master/tools/embedder/logo.png");
+    manifest.add("logo", "https://raw.github.com/aduros/flambe/master/tools/embedder/logo.png");
 
     // Sometimes the URL doesn't have a file extension, so the type must be specified
-    // Also note that the name can be any unique text, it's only used to load the asset by name
+    // Also note that the name can be any unique text, it's only used to lookup the asset by name
     manifest.add("facebookPhoto", "https://graph.facebook.com/bruno.e.garcia/picture", Image);
 
     System.loadAssetPack(manifest).get(function (pack) {
-        var logo = pack.loadTexture("logo.png");
-        var facebookPhoto = pack.loadTexture("facebookPhoto");
+        var logo = pack.getTexture("logo");
+        var facebookPhoto = pack.getTexture("facebookPhoto");
     });
 ```
 
@@ -63,7 +63,7 @@ load the MP3 if the environment supports it, otherwise (such as in Firefox) the 
 Once you have the asset pack, this will play the sound:
 
 ```js
-    var playback = pack.loadSound("mysound").play(); // or loop()
+    var playback = pack.getSound("mysound").play(); // or loop()
 ```
 
 Note the lack of file extension. The Playback object that is returned can be used to control
