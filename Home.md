@@ -2,6 +2,7 @@ Flambe is a fast, expressive, and cross-platform engine for Flash and HTML5 game
 
 ## Demos
 
+[ [[images/everybody-runs.png]] ](https://www.facebook.com/appcenter/everybodyruns)
 [ [[images/space-date.png]] ](https://aduros.com/space-date)
 [ [[images/monster.png]] ](https://aduros.com/flambe/demos/monster)
 [ [[images/physics.png]] ](https://aduros.com/flambe/demos/physics)
