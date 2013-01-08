@@ -1,5 +1,14 @@
 Be notified of new releases by joining the [mailing list].
 
+### Flambe 2.1: Unreleased
+- Added Sprite.scissor for rectangle masking.
+- Added Manifest.relativeBasePath/externalBasePath for loading assets from another location (such as a CDN).
+- Added System.external for interacting with external Javascript.
+- Added EmitterSprite/EmitterMold for displaying particle systems exported from Particle Designer.
+- Added optional default value to Storage.get().
+- Enabled Adobe Scout profiling in debug builds.
+- IE10 fixes.
+
 ### Flambe 2.0: Dec 2, 2012
 - **This release contains important breaking changes! See [[Migrating to Flambe 2.0]] for details.**
 - Added Texture.graphics for drawing to a texture. Use System.createTexture() to create an empty texture.
