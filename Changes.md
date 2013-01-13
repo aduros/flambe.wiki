@@ -1,6 +1,6 @@
 Be notified of new releases by joining the [mailing list].
 
-### Flambe 2.1: Unreleased
+### Flambe 2.1: Jan 13, 2012
 - Added Sprite.scissor for rectangle masking.
 - Added Manifest.relativeBasePath/externalBasePath for loading assets from another location (such as a CDN).
 - Added System.external for interacting with external Javascript.
