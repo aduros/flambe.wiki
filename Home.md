@@ -26,6 +26,7 @@ Flambe does a few things very well:
 - Builds native mobile apps using Adobe AIR with Stage3D.
 - Bitmap fonts, created in any tool that uses the BMFont format.
 - Support for [Flump] animations to efficiently display assets created in Flash.
+- Particle systems imported from [Particle Designer].
 - Integration with Node.js for multiplayer games that need a server. Compile
   both the client and server from one codebase.
 
@@ -33,4 +34,5 @@ See the [issues page] to get a feel for Flambe's roadmap and report bugs.
 
 [demo repository]: https://github.com/aduros/flambe-demos
 [Flump]: https://github.com/threerings/flump
+[Particle Designer]: http://www.71squared.com/particledesigner
 [issues page]: https://github.com/aduros/flambe/issues
