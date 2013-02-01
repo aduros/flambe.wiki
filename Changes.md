@@ -2,7 +2,7 @@ Be notified of new releases by joining the [mailing list].
 
 ### Flambe 2.2: Unreleased
 - Important Flump fixes. If you use Flump, you should upgrade and re-export your assets with the latest Flump version.
-- Added System.volume for easy global volume control.
+- Added System.volume for easy global volume control, thanks Kipp Ashford.
 - Added experimental WebGL renderer, see [issue #8] for more info.
 
 [issue #8]: https://github.com/aduros/flambe/issues/8
