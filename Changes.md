@@ -1,13 +1,13 @@
 Be notified of new releases by joining the [mailing list].
 
-### Flambe 2.2: Feb 5, 2012
+### Flambe 2.2: Feb 5, 2013
 - Important Flump fixes. If you use Flump, you should upgrade and re-export your assets with the latest Flump version.
 - Added System.volume for easy global volume control, thanks Kipp Ashford.
 - Added experimental WebGL renderer, see [issue #8] for more info.
 
 [issue #8]: https://github.com/aduros/flambe/issues/8
 
-### Flambe 2.1: Jan 13, 2012
+### Flambe 2.1: Jan 13, 2013
 - Added Sprite.scissor for rectangle masking.
 - Added Manifest.relativeBasePath/externalBasePath for loading assets from another location (such as a CDN).
 - Added System.external for interacting with external Javascript.
