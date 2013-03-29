@@ -2,7 +2,7 @@ This guide will walk you through installing and setting up Flambe.
 
 ## Requirements
 
-- [Haxe] 2.10 or higher.
+- [Haxe] 2.10. (Haxe 3 support is in the works)
 
 - [Python] 2.6 or higher, Flambe's build tool is written in Python. If you use
   Mac or Linux, you likely already have it installed. On Windows, it's a quick
