@@ -1,5 +1,14 @@
 Be notified of new releases by joining the [mailing list].
 
+### Flambe 2.3: Unreleased
+- Added System.accelerometer, thanks Bradley Baysinger.
+- Sounds automatically pause when the app is hidden, thanks Kipp Ashford.
+- Added TextSprite.wrapWidth and align. TextSprite.text now supports newline characters (\n). 
+- Revamped HTML asset loading. Implemented progress event support for all asset types. Stalled downloads are automatically retried.
+- Added support for WebP and JPEG-XR images, that are conditionally loaded on platforms that support them, similar to audio. In practice, Chrome supports WebP, IE9 and Flash support JPEG-XR.
+- System.web.openBrowser no longer gets popup blocked in Flash on some browsers.
+- MoviePlayer.movie is now an observable Value.
+
 ### Flambe 2.2: Feb 5, 2013
 - Important Flump fixes. If you use Flump, you should upgrade and re-export your assets with the latest Flump version.
 - Added System.volume for easy global volume control, thanks Kipp Ashford.
