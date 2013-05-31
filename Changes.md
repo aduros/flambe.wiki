@@ -1,7 +1,7 @@
 Be notified of new releases by joining the [mailing list].
 
-### Flambe 2.3: Unreleased
-- Added System.accelerometer, thanks Bradley Baysinger.
+### Flambe 2.3: May 31, 2013
+- Added System.motion, thanks Bradley Baysinger.
 - Sounds automatically pause when the app is hidden, thanks Kipp Ashford.
 - Added TextSprite.wrapWidth and align. TextSprite.text now supports newline characters (\n). 
 - Revamped HTML asset loading. Implemented progress event support for all asset types. Stalled downloads are automatically retried.
