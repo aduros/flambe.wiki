@@ -1,5 +1,12 @@
 Be notified of new releases by joining the [mailing list].
 
+### Flambe 3.0.0: Jun 17, 2013
+- **This release requires Haxe 3. See [[Migrating to Flambe 3]] for more info.**
+- Enabled the WebGL renderer by default, with fallback to canvas.
+- Fixed a Storage corner-case on Chrome Flash, thanks Vrian Candelaria.
+- Enable retina resolution on iPhone 5 HTML, thanks Keith McCullough.
+- Added Arrays.indexOf/lastIndexOf.
+
 ### Flambe 2.3: May 31, 2013
 - Added System.motion, thanks Bradley Baysinger.
 - Sounds automatically pause when the app is hidden, thanks Kipp Ashford.
