@@ -3,7 +3,7 @@
 Flambe 3 and onward requires Haxe 3. Haxe 3 comes with several useful new features, but also some breaking changes from 2.x. Luckily, handling those changes is easy.
 
 * Review the [Haxe 3 migration](http://haxe.org/manual/haxe3/migration) guide.
-* Consider using the [convert-haxe3] script to automatically perform the gruntwork renaming (eg, Hash<Foo> → Map<String,Foo>)
+* Consider using the [convert-haxe3] script to automatically perform the gruntwork renaming (eg, `Hash<Foo>` → `Map<String,Foo>`)
 
 [convert-haxe3]: https://github.com/aduros/flambe/blob/master/bin/convert-haxe3
 
