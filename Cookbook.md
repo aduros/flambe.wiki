@@ -1,5 +1,7 @@
 This article details how to perform some common tasks in Flambe.
 
+**Lots more recipes can be found over in [Mark's guide](https://github.com/markknol/flambe-guide/wiki).**
+
 # Beginner
 
 ## Customizing the embed page and size
