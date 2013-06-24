@@ -19,7 +19,7 @@ See the [[installation guide|Installation]].
 
 Flambe does a few things very well:
 
-- Really fast renderers for HTML5 canvas and Stage3D.
+- Really fast renderers for HTML5 canvas, WebGL, and Stage3D.
 - An intuitive asset loading system.
 - Support for both mouse and touch.
 - Excellent mobile web support.
