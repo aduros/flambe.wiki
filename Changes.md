@@ -4,6 +4,7 @@ Be notified of new releases by joining the [mailing list].
 - New and highly improved build tool. **The `flambe` command will replace wafl/Python in a later version. See [[Migrating to the Flambe command]] for more info.**
 - Live asset reloading in debug builds. Change an image, sound, or file in the assets/ directory and see the change reflected in the running game, no restart required. Thanks Dion Whitehead Amago.
 - Web browsers running debug builds will automatically refresh when the game is rebuilt.
+- Enable remote debugging for AIR debug builds.
 - AssetPack.getFile now returns a File instead of a String. Call toString() to get at the string data.
 - Added Sprite.pixelSnapping and default it to true. This avoids image rendering fuzziness in WebGL and Stage3D.
 - AssetPack, Texture, Image, and File now implement Disposable.
