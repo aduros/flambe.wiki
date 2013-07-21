@@ -1,5 +1,16 @@
 Be notified of new releases by joining the [mailing list].
 
+### Flambe 3.1.0: Unreleased
+- New and highly improved build tool. **The `flambe` command will replace wafl/Python in a later version. See [[Migrating to the Flambe command]] for more info.**
+- Live asset reloading in debug builds. Change an image, sound, or file in the assets/ directory and see the change reflected in the running game, no restart required. Thanks Dion Whitehead Amago.
+- Web browsers running debug builds will automatically refresh when the game is rebuilt.
+- AssetPack.getFile now returns a File instead of a String. Call toString() to get at the string data.
+- Added Sprite.pixelSnapping and default it to true. This avoids image rendering fuzziness in WebGL and Stage3D.
+- AssetPack, Texture, Image, and File now implement Disposable.
+- Added support for radial particle emitters, thanks Ali Jaya Meilio Lie.
+- Added EmitterSprite.numParticles.
+- Added overdraw visualization for performance testing, toggle it in debug builds by pressing ctrl-O.
+
 ### Flambe 3.0.0: Jun 17, 2013
 - **This release requires Haxe 3. See [[Migrating to Flambe 3]] for more info.**
 - Enabled the WebGL renderer by default, with fallback to canvas.
