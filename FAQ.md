@@ -20,21 +20,23 @@ subclasses Sprite will share the "Sprite" namespace. Under the hood, this is
 implemented by giving a unique ID to each class that _directly_ extends
 Component.
 
-**Does Flambe use NME or target C++?**
+**Does Flambe use NME/OpenFL or target C++?**
 
-No. I think Stage3D performance under AIR is acceptable for most mobile games,
-and comes with features that aren't in NME yet (Web views, video, camera). It's
-possible an NME/C++ backend could be added as an option in the future, but
-adding a C++ backend will mean a lot of time testing and fixing native quirks.
-I'd rather spend that time on the HTML5 and Flash targets, and actually shipping
-the game I'm working on :)
+No. Stage3D performance under AIR is acceptable for most mobile games, and comes
+with features that aren't in NME yet (debugging, web views, video, camera, easy
+native extensions). Using AIR allows us to reuse 99% of the code from the Flash
+target, which means less bugs. When testing your game in Flash, you can be
+pretty confident that it will look the same in Android and iOS.
+
+It's possible an NME/C++ backend might be added in the future, but that will
+entail a lot of time testing and fixing native quirks, so it isn't a priority
+right now.
 
 **How do I do conditional compilation?**
 
-Sometimes you need two builds to be slightly different. The quick and dirty way
-is to use the compiler preprocessor: `#if flambe_air foo() #else bar() #end`
-will compile to foo() in AIR, and bar() in Flash and HTML5. The clean and
-scalable way is to add another build line to your wscript that compiles a
-different main class.
+Sometimes you need two builds to be slightly different. One way is to use the
+compiler preprocessor: `#if android foo() #else bar() #end` will compile to
+foo() in Android, and bar() elsewhere. Another way is to have multiple .yaml
+configs that point at different main classes.
 
 [demo repository]: https://github.com/aduros/flambe-demos
