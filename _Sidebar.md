@@ -1,5 +1,4 @@
 * [[Installation]]: Getting started
-* [[Wafl]]: Flambe's build tool
 * [[Cookbook]]: Common recipes
 * [[FAQ]]: Frequently Asked Questions
 
