@@ -27,6 +27,7 @@ Flambe does a few things very well:
 - Bitmap fonts, created in any tool that uses the BMFont format.
 - Support for [Flump] animations to efficiently display assets created in Flash.
 - Particle systems imported from [Particle Designer].
+- Asset live-reloading for development. Change an asset and immediately see the change in the running game, with no restart.
 
 ...and more! See the [issues page] to get a feel for Flambe's roadmap and report bugs.
 
