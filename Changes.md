@@ -1,5 +1,9 @@
 Be notified of new releases by joining the [mailing list].
 
+### Flambe 3.x.x: Unreleased
+- Added support for using AIR native extensions (ANEs) and SWCs. Just place them in your libs/ directory. See [this demo](https://github.com/aduros/flambe-demos/tree/master/extensions) for an example.
+- Added "android" section to flambe.yaml for extra Android configuration.
+
 ### Flambe 3.1.0: Jul 21, 2013
 - New and highly improved build tool. **The `flambe` command will replace wafl/Python in a later version. See [[Migrating to the Flambe command]] for more info.**
 - Live asset reloading in debug builds. Change an image, sound, or file in the assets/ directory and see the change reflected in the running game, no restart required. Thanks Dion Whitehead Amago.
