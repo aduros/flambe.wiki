@@ -6,6 +6,7 @@ This guide will walk you through installing and setting up Flambe.
 
 - [NodeJS] 0.8 or higher, Flambe's build tool is written in Node. On Windows,
   you may need to reboot after this step.
+  (latest node - v0.10.14 has a regression: http://bit.ly/1bSn8b2, please use another version)
 
 ## Downloading
 
