@@ -2,7 +2,10 @@ Be notified of new releases by joining the [mailing list].
 
 ### Flambe 3.x.x: Unreleased
 - Added support for using AIR native extensions (ANEs) and SWCs. Just place them in your libs/ directory. See [this demo](https://github.com/aduros/flambe-demos/tree/master/extensions) for an example.
-- Added "android" section to flambe.yaml for extra Android configuration.
+- Added iOS support to the new build tool.
+- Added more config options to flambe.yaml: "android", "ios", "extra_paths", "orientation", and "fullscreen".
+- Fixed the tilted graphics bug on the Android 4 stock browser.
+- Switched `flambe serve` port to 7000 so it doesn't conflict with standard Mac tools, thanks Stéphane Le Dorze.
 
 ### Flambe 3.1.0: Jul 21, 2013
 - New and highly improved build tool. **The `flambe` command will replace wafl/Python in a later version. See [[Migrating to the Flambe command]] for more info.**
