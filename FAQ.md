@@ -2,8 +2,8 @@ Frequently Asked Questions:
 
 **How do I _____ using Flambe?**
 
-Check out the [[Cookbook]], which lists some common tasks and best practices. The code samples in
-the [demo repository] might also be helpful.
+Check out the [[Cookbook]], which lists some common tasks and best practices.
+The code samples in the [demo repository] might also be helpful.
 
 **How does the entity-component system work?**
 
@@ -38,5 +38,10 @@ Sometimes you need two builds to be slightly different. One way is to use the
 compiler preprocessor: `#if android foo() #else bar() #end` will compile to
 foo() in Android, and bar() elsewhere. Another way is to have multiple .yaml
 configs that point at different main classes.
+
+**Is Linux development supported?**
+
+Yes, except for iOS. The AIR SDK for Mac OSX actually works fine on Linux for
+Android development. iOS development requires Mac or Windows.
 
 [demo repository]: https://github.com/aduros/flambe-demos
