@@ -39,7 +39,7 @@ compiler preprocessor: `#if android foo() #else bar() #end` will compile to
 foo() in Android, and bar() elsewhere. Another way is to have multiple .yaml
 configs that point at different main classes.
 
-**Is Linux development supported?**
+**Is development on Linux supported?**
 
 Yes, except for iOS. The AIR SDK for Mac OSX actually works fine on Linux for
 Android development. iOS development requires Mac or Windows.
