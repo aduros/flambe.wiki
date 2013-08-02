@@ -48,7 +48,7 @@ constructed, to load assets from other sources over the web.
 
     // Sometimes the URL doesn't have a file extension, so the type must be specified
     // Also note that the name can be any unique text, it's only used to lookup the asset by name
-    manifest.add("facebookPhoto", "https://graph.facebook.com/bruno.e.garcia/picture", Image);
+    manifest.add("facebookPhoto", "https://graph.facebook.com/bruno.e.garcia/picture", JPG);
 
     System.loadAssetPack(manifest).get(function (pack) {
         var logo = pack.getTexture("logo");
