@@ -11,10 +11,11 @@ This guide will walk you through installing and setting up Flambe.
 
 Download and setup Flambe by running:
 
-    (sudo) npm install -g flambe
+    npm install -g flambe
     flambe update
 
-Don't forget to pass -g to `npm install`.
+On Mac and Linux, you'll need to run both these commands as root using `sudo`.
+Also remember to pass the -g flag to `npm install`.
 
 ## Onwards!
 
