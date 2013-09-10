@@ -24,6 +24,7 @@ Flambe does a few things very well:
 - Support for input devices: mouse, touch, keyboard, accelerometer.
 - Excellent mobile web support.
 - Builds native mobile apps using Adobe AIR with Stage3D.
+- Audio playback that just works, even in HTML5. Place a .mp3 and .ogg in your assets/ directory, and Flambe does the rest.
 - Bitmap fonts, created in any tool that uses the BMFont format.
 - Support for [Flump] animations to efficiently display assets created in Flash.
 - Particle systems imported from [Particle Designer].
