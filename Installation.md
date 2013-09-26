@@ -7,6 +7,8 @@ This guide will walk you through installing and setting up Flambe.
 - [NodeJS] 0.8 or higher, Flambe's build tool is written in Node. On Windows,
   you may need to reboot after this step.
 
+- [Java] runtime.
+
 ## Downloading
 
 Download and setup Flambe by running:
@@ -47,6 +49,7 @@ For help on how to perform some common tasks, check out the [[Cookbook]] and
 
 [Haxe]: http://haxe.org/download
 [NodeJS]: http://nodejs.org
+[Java]: https://www.java.com/en/download
 [debug player]: http://www.adobe.com/support/flashplayer/downloads.html
 [demos]: https://github.com/aduros/flambe-demos
 [Mark Knol's Guide]: https://github.com/markknol/flambe-guide/wiki
