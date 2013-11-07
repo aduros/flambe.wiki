@@ -2,6 +2,7 @@ Be notified of new releases by joining the [mailing list].
 
 ### Flambe 3.1.2: Nov 7, 2013
 - Support the new Web Audio spec used by Firefox.
+- Calls to emit() again while a signal is already dispatching will be queued up for when the dispatch ends instead of asserting.
 - Lots of little fixes and optimizations to Flump, audio, and rendering.
 
 ### Flambe 3.1.1: Jul 28, 2013
