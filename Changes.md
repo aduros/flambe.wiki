@@ -1,5 +1,9 @@
 Be notified of new releases by joining the [mailing list].
 
+### Flambe 3.1.2: Nov 7, 2013
+- Support the new Web Audio spec used by Firefox.
+- Lots of little fixes and optimizations to Flump, audio, and rendering.
+
 ### Flambe 3.1.1: Jul 28, 2013
 - Added support for using AIR native extensions (ANEs) and SWCs. Just place them in your libs/ directory. See [this demo](https://github.com/aduros/flambe-demos/tree/master/extensions) for an example.
 - Added iOS support to the new build tool.
