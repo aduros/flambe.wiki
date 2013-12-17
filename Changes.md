@@ -116,6 +116,9 @@ Be notified of new releases by joining the [mailing list].
 - Python 3 support in wafl.
 
 ### Flambe 1.0: Jun 18, 2012
-- Hello world!
+- Initial stable release.
+
+### Flambe 0.0: Mar 23, 2011
+- First commit!
 
 [mailing list]: https://groups.google.com/forum/#!forum/flambe
