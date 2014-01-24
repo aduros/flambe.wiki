@@ -26,6 +26,7 @@ Flambe does a few things very well:
 - Builds native mobile apps using Adobe AIR with Stage3D.
 - Audio playback that just works, even in HTML5. Place a .mp3 and .ogg in your assets/ directory, and Flambe does the rest.
 - Bitmap fonts, created in any tool that uses the BMFont format.
+- Scene management.
 - Support for [Flump] animations to efficiently display assets created in Flash.
 - Particle systems imported from [Particle Designer].
 - Asset live-reloading for development. Change an asset and immediately see the change in the running game, with no restart.
