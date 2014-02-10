@@ -1,4 +1,4 @@
-Here is a small sample of the 150+ high performance, truly cross-platform games built with Flambe.
+This is a small sample of the 150+ high performance, truly cross-platform games built with Flambe.
 
 <table><tr><td valign="top" width="400">
 
@@ -7,7 +7,7 @@ Here is a small sample of the 150+ high performance, truly cross-platform games 
     <img width="400" height="300" src="images/showcase/spongebobs-gone-missing.png">
     <br>Play on
     <a href="http://www.nick.com/games/spongebob-squarepants-spongebobs-gone-missing.html"><b>Desktop</b></a> or
-    <a href="http://www.nick.com/games/spongebob-squarepants-spongebobs-gone-missing.html?apiKey=djtrrm0p"><b>Mobile</b></a>
+    <a href="http://www.nick.com/games/mobile/spongebob-squarepants-spongebobs-gone-missing.html"><b>Mobile</b></a>
     <br>Watch a <a href="http://www.youtube.com/watch?v=PpqkBFJIc6c">gameplay video</a>
     <br>Tags: Platformer
 
@@ -45,7 +45,7 @@ Here is a small sample of the 150+ high performance, truly cross-platform games 
     <img width="400" height="300" src="images/showcase/scary-godparents.png">
     <br>Play on
     <a href="http://www.nick.com/games/the-fairly-oddparents-scary-godparents.html"><b>Desktop</b></a> or
-    <a href="http://www.nick.com/games/the-fairly-oddparents-scary-godparents.html?apiKey=djtrrm0p"><b>Mobile</b></a>
+    <a href="http://www.nick.com/games/mobile/the-fairly-oddparents-scary-godparents.html"><b>Mobile</b></a>
     <br>Read the <a href="http://teamcooper.co.uk/work/fairly-oddparents-scary-godparents/">blog post</a>
     <br>Watch a <a href="http://www.youtube.com/watch?v=cpK4OIFwMwM">gameplay video</a>
     <br>Tags: Arcade
@@ -65,8 +65,7 @@ Here is a small sample of the 150+ high performance, truly cross-platform games 
     <h6>Published by Nick Jr</h6>
     <img width="400" height="300" src="images/showcase/magic-land.png">
     <br>Play on
-    <a href="http://www.nickjr.com/kids-games/dora-magic-land-adventure.html"><b>Desktop</b></a> or
-    <a href="http://client-archive.workinman.com/clients/nickjr/dora/magic_land_adventure/build/html5/"><b>Mobile</b></a>
+    <a href="http://www.nickjr.com/kids-games/dora-magic-land-adventure.html"><b>Desktop and Mobile</b></a>
     <br>Watch a <a href="http://www.youtube.com/watch?v=HgwJA6rG1AY">gameplay video</a>
     <br>Tags: Platformer, educational
 
@@ -86,7 +85,7 @@ Here is a small sample of the 150+ high performance, truly cross-platform games 
     <img width="400" height="300" src="images/showcase/republic-city-run.png">
     <br>Play on
     <a href="http://www.nick.com/games/legend-of-korra-republic-city-run.html"><b>Desktop</b></a> or
-    <a href="http://www.nick.com/games/legend-of-korra-republic-city-run.html?apiKey=djtrrm0p"><b>Mobile</b></a>
+    <a href="http://www.nick.com/games/mobile/legend-of-korra-republic-city-run.html"><b>Mobile</b></a>
     <br>Watch a <a href="https://www.youtube.com/watch?v=Ts9stlA79cw">gameplay video</a>
     <br>Tags: Endless tapper
 
@@ -97,7 +96,7 @@ Here is a small sample of the 150+ high performance, truly cross-platform games 
     <img width="400" height="300" src="images/showcase/patty-plunder.png">
     <br>Play on
     <a href="http://www.nick.com/games/spongebob-squarepants-planktons-patty-plunder.html"><b>Desktop</b></a> or
-    <a href="http://www.nick.com/games/spongebob-squarepants-planktons-patty-plunder.html?apiKey=djtrrm0p"><b>Mobile</b></a>
+    <a href="http://www.nick.com/games/mobile/spongebob-squarepants-planktons-patty-plunder.html"><b>Mobile</b></a>
     <br>Watch a <a href="https://www.youtube.com/watch?v=AHoYWvUz8Dc">gameplay video</a>
     <br>Tags: Physics, puzzle
 
@@ -108,7 +107,7 @@ Here is a small sample of the 150+ high performance, truly cross-platform games 
     <img width="400" height="300" src="images/showcase/sirenix-surfers.png">
     <br>Play on
     <a href="http://www.nick.com/games/winx-sirenix-surfers.html"><b>Desktop</b></a> or
-    <a href="http://www.nick.com/games/winx-sirenix-surfers.html?apiKey=djtrrm0p"><b>Mobile</b></a>
+    <a href="http://www.nick.com/games/mobile/winx-sirenix-surfers.html"><b>Mobile</b></a>
     <br>Watch a <a href="https://www.youtube.com/watch?v=sKXF6us0Hek">gameplay video</a>
     <br>Tags: Endless tapper
 
@@ -119,7 +118,7 @@ Here is a small sample of the 150+ high performance, truly cross-platform games 
     <img width="400" height="300" src="images/showcase/kca-pinball.png">
     <br>Play on
     <a href="http://www.nick.com/games/kca-2013-pinball-slimecade.html"><b>Desktop</b></a> or
-    <a href="http://www.nick.com/games/kca-2013-pinball-slimecade.html?apiKey=djtrrm0p"><b>Mobile</b></a>
+    <a href="http://www.nick.com/games/mobile/kca-2013-pinball-slimecade.html"><b>Mobile</b></a>
     <br>Tags: Physics, arcade
 
 </td></tr><tr><td valign="top" width="400">
