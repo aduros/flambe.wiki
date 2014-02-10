@@ -1,1 +1,1 @@
-<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/57x57.png" width="57" height="57" align="absmiddle"> **Flambe** | [[Installation]] | [[FAQ]] | [[Changes]] | [[API Reference]] | [Forum](https://groups.google.com/forum/#!forum/flambe)
+<img src="https://raw.github.com/aduros/flambe/master/command/data/scaffold/icons/57x57.png" width="57" height="57" align="absmiddle"> **Flambe** | [[Installation]] | [[FAQ]] | [[Changes]] | [API Reference](https://aduros.com/flambe/api) | [Forum](https://groups.google.com/forum/#!forum/flambe)
