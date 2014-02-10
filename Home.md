@@ -4,6 +4,16 @@ Flambe is a fast, expressive, and cross-platform engine for Flash and HTML5 game
 
 See the [[installation guide|Installation]].
 
+## Code Samples
+
+[ [[images/space-date.png]] ](https://aduros.com/space-date)
+[ [[images/monster.png]] ](https://aduros.com/flambe/demos/monster)
+[ [[images/physics.png]] ](https://aduros.com/flambe/demos/physics)
+[ [[images/shooter.png]] ](https://aduros.com/flambe/demos/shooter)
+[ [[images/piratemark.png]] ](https://aduros.com/flambe/demos/piratemark)
+
+The source code for these samples and others are available in the [demo repository].
+
 ## Features
 
 Flambe does a few things very well:
@@ -21,16 +31,6 @@ Flambe does a few things very well:
 - Asset live-reloading for development. Change an asset and immediately see the change in the running game, with no restart.
 
 ...and more! See the [issues page] to get a feel for Flambe's roadmap and report bugs.
-
-## Code Samples
-
-[ [[images/space-date.png]] ](https://aduros.com/space-date)
-[ [[images/monster.png]] ](https://aduros.com/flambe/demos/monster)
-[ [[images/physics.png]] ](https://aduros.com/flambe/demos/physics)
-[ [[images/shooter.png]] ](https://aduros.com/flambe/demos/shooter)
-[ [[images/piratemark.png]] ](https://aduros.com/flambe/demos/piratemark)
-
-The source code for these samples and others are available in the [demo repository].
 
 [demo repository]: https://github.com/aduros/flambe-demos
 [Flump]: https://github.com/threerings/flump
