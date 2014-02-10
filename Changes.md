@@ -1,5 +1,11 @@
 Be notified of new releases by joining the [mailing list].
 
+### Flambe 3.1.3: Unreleased
+- Added `-D flambe_transparent` for transparent canvas backgrounds, HTML only.
+- Added Font.lineHeight.
+- HTML asset loader improvements and fixes.
+- Improved support for Kindle Fire, Microsoft Surface, iOS 7.1.
+
 ### Flambe 3.1.2: Nov 7, 2013
 - Support the new Web Audio spec used by Firefox.
 - Calls to emit() again while a signal is already dispatching will be queued up for when the dispatch ends instead of asserting.
