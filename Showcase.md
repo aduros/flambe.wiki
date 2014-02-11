@@ -40,6 +40,24 @@ This is a small sample of the 150+ high performance, truly cross-platform games 
 
 </td></tr><tr><td valign="top" width="400">
 
+    <h4>Max Steel: Steel Defense</h4>
+    <h6>Published by Mattel</h6>
+    <img width="400" height="300" src="images/showcase/steel-defense.png">
+    <br>Play on
+    <a href="http://www.maxsteel.com/en-us/games/play/sniper-level-1/quick/"><b>Desktop and Mobile</b></a>
+    <br>Tags: Arcade, shooter
+
+</td><td valign="top" width="400">
+
+    <h4>Minnie-rella's Magical Journey</h4>
+    <h6>Published by Disney Junior</h6>
+    <img width="400" height="300" src="images/showcase/minnie-magical-journey.png">
+    <br>Play on
+    <a href="http://disneyjunior.com/disneyjunior-minnie-rella-s-magical-journey"><b>Desktop and Mobile</b></a>
+    <br>Tags: Storybook, educational
+
+</td></tr><tr><td valign="top" width="400">
+
     <h4>Fairly Odd Parents: Scary God Parents</h4>
     <h6>Published by Nickelodeon</h6>
     <img width="400" height="300" src="images/showcase/scary-godparents.png">
@@ -62,7 +80,7 @@ This is a small sample of the 150+ high performance, truly cross-platform games 
 </td></tr><tr><td valign="top" width="400">
 
     <h4>Dora's Magic Land Adventure</h4>
-    <h6>Published by Nick Jr</h6>
+    <h6>Published by Nick Jr.</h6>
     <img width="400" height="300" src="images/showcase/magic-land.png">
     <br>Play on
     <a href="http://www.nickjr.com/kids-games/dora-magic-land-adventure.html"><b>Desktop and Mobile</b></a>
