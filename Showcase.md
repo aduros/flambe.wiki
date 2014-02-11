@@ -105,7 +105,7 @@ This is a small sample of the 150+ high performance, truly cross-platform games 
     <a href="http://www.nick.com/games/legend-of-korra-republic-city-run.html"><b>Desktop</b></a> or
     <a href="http://www.nick.com/games/mobile/legend-of-korra-republic-city-run.html"><b>Mobile</b></a>
     <br>Watch a <a href="https://www.youtube.com/watch?v=Ts9stlA79cw">gameplay video</a>
-    <br>Tags: Endless tapper
+    <br>Tags: Endless runner
 
 </td><td valign="top" width="400">
 
@@ -127,7 +127,7 @@ This is a small sample of the 150+ high performance, truly cross-platform games 
     <a href="http://www.nick.com/games/winx-sirenix-surfers.html"><b>Desktop</b></a> or
     <a href="http://www.nick.com/games/mobile/winx-sirenix-surfers.html"><b>Mobile</b></a>
     <br>Watch a <a href="https://www.youtube.com/watch?v=sKXF6us0Hek">gameplay video</a>
-    <br>Tags: Endless tapper
+    <br>Tags: Endless runner
 
 </td><td valign="top" width="400">
 
@@ -178,7 +178,7 @@ This is a small sample of the 150+ high performance, truly cross-platform games 
     <img width="400" height="300" src="images/showcase/everybody-runs.png">
     <br>Play on
     <a href="https://www.facebook.com/appcenter/everybodyruns"><b>Desktop and Mobile</b></a>
-    <br>Tags: Endless tapper, multiplayer, social
+    <br>Tags: Endless runner, multiplayer, social
 
 </td></tr><tr><td valign="top" width="400">
 
@@ -188,7 +188,7 @@ This is a small sample of the 150+ high performance, truly cross-platform games 
     <br>Play on
     <a href="http://farterchristmas.com"><b>Desktop and Mobile</b></a>
     <br>Read the <a href="http://teamcooper.co.uk/work/farter-christmas/">blog post</a>
-    <br>Tags: Endless tapper, social
+    <br>Tags: Endless runner, social
 
 </td><td valign="top" width="400">
 
