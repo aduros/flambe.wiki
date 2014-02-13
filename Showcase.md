@@ -70,12 +70,12 @@ This is a limited sample of the 150+ high performance, truly cross-platform game
 
 </td><td valign="top" width="400">
 
-    <h4>Wander Over Yonder: Galactic Greetings</h4>
+    <h4>Tangled: Double Trouble</h4>
     <h6>Published by Disney</h6>
-    <img width="400" height="300" src="images/showcase/galactic-greetings.png">
+    <img width="400" height="300" src="images/showcase/tangled-double-trouble.png">
     <br>Play on
-    <a href="http://games.disney.com/disneychannel-wander-over-yonder-galactic-greetings"><b>Desktop and Mobile</b></a>
-    <br>Tags: Creative
+    <a href="http://play.disney.com/html5/tan_spl_plt_doubletrouble/"><b>Desktop and Mobile</b></a>
+    <br>Tags: Platformer
 
 </td></tr><tr><td valign="top" width="400">
 
@@ -95,6 +95,47 @@ This is a limited sample of the 150+ high performance, truly cross-platform game
     <br>Play on
     <a href="http://m.agame.com/games/puzzle/mahjong_express"><b>Desktop and Mobile</b></a>
     <br>Tags: Puzzle
+
+</td></tr><tr><td valign="top" width="400">
+
+    <h4>Minnie's Fashion Frenzy</h4>
+    <h6>Published by Disney</h6>
+    <img width="400" height="300" src="images/showcase/minnies-fashion-frenzy.png">
+    <br>Play on
+    <a href="http://games.disney.com/minnie-s-fashion-frenzy"><b>Desktop and Mobile</b></a>
+    <br>Try the localized <a href="http://games.disney.com/furor-por-la-moda-de-minnie">Spanish version</a>
+    <br>Tags: Puzzle, arcade
+
+</td><td valign="top" width="400">
+
+    <h4>Wander Over Yonder: Galactic Greetings</h4>
+    <h6>Published by Disney</h6>
+    <img width="400" height="300" src="images/showcase/galactic-greetings.png">
+    <br>Play on
+    <a href="http://games.disney.com/disneychannel-wander-over-yonder-galactic-greetings"><b>Desktop and Mobile</b></a>
+    <br>Tags: Creative
+
+</td></tr><tr><td valign="top" width="400">
+
+    <h4>Legend of Korra: Republic City Run</h4>
+    <h6>Published by Nickelodeon</h6>
+    <img width="400" height="300" src="images/showcase/republic-city-run.png">
+    <br>Play on
+    <a href="http://www.nick.com/games/legend-of-korra-republic-city-run.html"><b>Desktop</b></a> or
+    <a href="http://www.nick.com/games/mobile/legend-of-korra-republic-city-run.html"><b>Mobile</b></a>
+    <br>Watch a <a href="https://www.youtube.com/watch?v=Ts9stlA79cw">gameplay video</a>
+    <br>Tags: Endless runner
+
+</td><td valign="top" width="400">
+
+    <h4>SpongeBob: Plankton's Patty Plunder</h4>
+    <h6>Published by Nickelodeon</h6>
+    <img width="400" height="300" src="images/showcase/patty-plunder.png">
+    <br>Play on
+    <a href="http://www.nick.com/games/spongebob-squarepants-planktons-patty-plunder.html"><b>Desktop</b></a> or
+    <a href="http://www.nick.com/games/mobile/spongebob-squarepants-planktons-patty-plunder.html"><b>Mobile</b></a>
+    <br>Watch a <a href="https://www.youtube.com/watch?v=AHoYWvUz8Dc">gameplay video</a>
+    <br>Tags: Physics, puzzle
 
 </td></tr><tr><td valign="top" width="400">
 
