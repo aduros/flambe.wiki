@@ -139,28 +139,6 @@ This is a limited sample of the 150+ high performance, truly cross-platform game
 
 </td></tr><tr><td valign="top" width="400">
 
-    <h4>Legend of Korra: Republic City Run</h4>
-    <h6>Published by Nickelodeon</h6>
-    <img width="400" height="300" src="images/showcase/republic-city-run.png">
-    <br>Play on
-    <a href="http://www.nick.com/games/legend-of-korra-republic-city-run.html"><b>Desktop</b></a> or
-    <a href="http://www.nick.com/games/mobile/legend-of-korra-republic-city-run.html"><b>Mobile</b></a>
-    <br>Watch a <a href="https://www.youtube.com/watch?v=Ts9stlA79cw">gameplay video</a>
-    <br>Tags: Endless runner
-
-</td><td valign="top" width="400">
-
-    <h4>SpongeBob: Plankton's Patty Plunder</h4>
-    <h6>Published by Nickelodeon</h6>
-    <img width="400" height="300" src="images/showcase/patty-plunder.png">
-    <br>Play on
-    <a href="http://www.nick.com/games/spongebob-squarepants-planktons-patty-plunder.html"><b>Desktop</b></a> or
-    <a href="http://www.nick.com/games/mobile/spongebob-squarepants-planktons-patty-plunder.html"><b>Mobile</b></a>
-    <br>Watch a <a href="https://www.youtube.com/watch?v=AHoYWvUz8Dc">gameplay video</a>
-    <br>Tags: Physics, puzzle
-
-</td></tr><tr><td valign="top" width="400">
-
     <h4>Winx Club: Sirenix Surfers</h4>
     <h6>Published by Nickelodeon</h6>
     <img width="400" height="300" src="images/showcase/sirenix-surfers.png">
