@@ -474,24 +474,6 @@ This is a limited sample of the 150+ high performance, truly cross-platform game
 
 </td></tr><tr><td valign="top" width="400">
 
-    <h4>Winx: Sirenix Surfers </h4>
-    <h6>Published by Nickelodeon</h6>
-    <img width="400" height="300" src="http://nick.mtvnimages.com/nick/games/images/winx/surferPromo5-3copy.jpg?width=400&height=300">
-    <br>Play on
-    <a href="http://www.nick.com/games/winx-sirenix-surfers.html"><b>Desktop</b></a> or
-    <a href="http://www.nick.com/games/mobile/winx-sirenix-surfers.html"><b>Mobile</b></a>
-
-</td><td valign="top" width="400">
-
-    <h4>Sanjay and Craig: The Frycade </h4>
-    <h6>Published by Nickelodeon</h6>
-    <img width="400" height="300" src="http://nick.mtvnimages.com/nick/games/images/sanjay-and-craig/featured/sanjay-and-craig-the-frycade-4x3.jpg?width=400&height=300">
-    <br>Play on
-    <a href="http://www.nick.com/games/sanjay-and-craig-the-frycade.html"><b>Desktop</b></a> or
-    <a href="http://www.nick.com/games/mobile/sanjay-and-craig-the-frycade.html"><b>Mobile</b></a>
-
-</td></tr><tr><td valign="top" width="400">
-
     <h4>Power Rangers Megaforce: Robo Knight Flight Fight </h4>
     <h6>Published by Nickelodeon</h6>
     <img width="400" height="300" src="http://nick.mtvnimages.com/nick/games/images/power-rangers/PR_RoboKnight_696x522.jpg?width=400&height=300">
@@ -501,12 +483,12 @@ This is a limited sample of the 150+ high performance, truly cross-platform game
 
 </td><td valign="top" width="400">
 
-    <h4>SpongeBob SquarePants: Plankton's Patty Plunder </h4>
+    <h4>Sanjay and Craig: The Frycade </h4>
     <h6>Published by Nickelodeon</h6>
-    <img width="400" height="300" src="http://nick.mtvnimages.com/nick/games/images/spongebob-squarepants/sb_plankton_plunder_4x3.jpg?width=400&height=300">
+    <img width="400" height="300" src="http://nick.mtvnimages.com/nick/games/images/sanjay-and-craig/featured/sanjay-and-craig-the-frycade-4x3.jpg?width=400&height=300">
     <br>Play on
-    <a href="http://www.nick.com/games/spongebob-squarepants-planktons-patty-plunder.html"><b>Desktop</b></a> or
-    <a href="http://www.nick.com/games/mobile/spongebob-squarepants-planktons-patty-plunder.html"><b>Mobile</b></a>
+    <a href="http://www.nick.com/games/sanjay-and-craig-the-frycade.html"><b>Desktop</b></a> or
+    <a href="http://www.nick.com/games/mobile/sanjay-and-craig-the-frycade.html"><b>Mobile</b></a>
 
 </td></tr><tr><td valign="top" width="400">
 
