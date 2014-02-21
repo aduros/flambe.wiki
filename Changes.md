@@ -1,6 +1,10 @@
 Be notified of new releases by joining the [mailing list].
 
 ### Flambe 3.1.3: Unreleased
+- Added Texture.subTexture(), Texture.split(), for conveniently working with texture atlases.
+- Added Library.fromFlipbooks(), for support for non-Flump flipbook animations.
+- Added Sprite.pointerIn/pointerOut signals.
+- Added flambe.util.Pool.
 - Added `-D flambe_transparent` for transparent canvas backgrounds, HTML only.
 - Added Font.lineHeight.
 - HTML asset loader improvements and fixes.
