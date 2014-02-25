@@ -1,14 +1,19 @@
 Be notified of new releases by joining the [mailing list].
 
-### Flambe 3.1.3: Unreleased
+### Flambe 4.0.0: Unreleased
+- Added System.renderer. Moved System.createTexture() and hasGPU to System.renderer.
 - Added Texture.subTexture(), Texture.split(), for conveniently working with texture atlases.
 - Added Library.fromFlipbooks(), for support for non-Flump flipbook animations.
 - Added Sprite.pointerIn/pointerOut signals.
+- Added TextSprite.letterSpacing/lineSpacing.
+- Added Font.lineHeight.
 - Added flambe.util.Pool.
 - Added `-D flambe_transparent` for transparent canvas backgrounds, HTML only.
-- Added Font.lineHeight.
+- Implemented stage.lockOrientation() in HTML.
 - HTML asset loader improvements and fixes.
 - Improved support for Kindle Fire, Microsoft Surface, iOS 7.1.
+- Newly formatted API documentation.
+- Minimum AIR version increased to 4.0.
 
 ### Flambe 3.1.2: Nov 7, 2013
 - Support the new Web Audio spec used by Firefox.
