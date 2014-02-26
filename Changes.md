@@ -9,10 +9,12 @@ Be notified of new releases by joining the [mailing list].
 - Added Font.lineHeight.
 - Added flambe.util.Pool.
 - Added `-D flambe_transparent` for transparent canvas backgrounds, HTML only.
+- Right-click events are now passed to the game.
 - Implemented stage.lockOrientation() in HTML.
 - HTML asset loader improvements and fixes.
 - Improved support for Kindle Fire, Microsoft Surface, iOS 7.1.
 - Newly formatted API documentation.
+- Minimum Flash version increased to 11.2.
 - Minimum AIR version increased to 4.0.
 
 ### Flambe 3.1.2: Nov 7, 2013
