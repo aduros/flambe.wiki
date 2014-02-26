@@ -1,4 +1,4 @@
-This is a limited sample of the 150+ high performance, truly cross-platform games built with Flambe.
+This is a limited sample of the HTML5 games built with Flambe. See the main [[Showcase]] for more games.
 
 <table><tr><td valign="top" width="400">
 
