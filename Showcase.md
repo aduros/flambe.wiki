@@ -161,7 +161,7 @@ This is a limited sample of the 150+ high performance, truly cross-platform game
 </td></tr><tr><td valign="top" width="400">
 
     <h4>Tweet Fighter</h4>
-    <h6>Published by KPN HTML5</h6>
+    <h6>Published by KPN Mobile</h6>
     <img width="400" height="300" src="images/showcase/tweetfighter.png">
     <br>Play in
     <a href="http://www.tweetfighter.nl/"><b>Flash and HTML5</b></a>
