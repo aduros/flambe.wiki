@@ -11,4 +11,4 @@ There are a few breaking changes in Flambe 4, but they are all simple renames:
 | `Manifest.buildLocalized` | `Manifest.fromAssetsLocalized` |
 | `Mixer.newSound`          | `Mixer.createSound` |
 
-These changes were done to make things more organized and consistent.
+These changes were made to make things more organized and consistent.
