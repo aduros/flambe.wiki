@@ -3,6 +3,7 @@ Be notified of new releases by joining the [mailing list].
 ### Flambe 4.0.0: Unreleased
 
 - See [[Migrating to Flambe 4]] for step-by-step instructions to migrating your project.
+- Added Firefox OS platform target.
 - Added System.renderer. Moved System.createTexture() and hasGPU to System.renderer.
 - Added Texture.subTexture(), Texture.split(), for conveniently working with texture atlases.
 - Added Library.fromFlipbooks(), for support for non-Flump flipbook animations.
@@ -10,7 +11,9 @@ Be notified of new releases by joining the [mailing list].
 - Added TextSprite.letterSpacing/lineSpacing.
 - Added Font.lineHeight.
 - Added flambe.util.Pool.
+- Added flambe.sound.PlaySound.
 - Added `-D flambe_transparent` for transparent canvas backgrounds, HTML only.
+- Renamed Playback.ended to Playback.complete, changed it an observable Value<Bool>.
 - Renamed Graphics.draw(Sub)Image to Graphics.draw(Sub)Texture.
 - Renamed Manifest.build(Localized) to Manifest.fromAssets(Localized).
 - Right-click events are now passed to the game.
