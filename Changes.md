@@ -1,6 +1,8 @@
 Be notified of new releases by joining the [mailing list].
 
 ### Flambe 4.0.0: Unreleased
+
+- See [[Migrating to Flambe 4]] for step-by-step instructions to migrating your project.
 - Added System.renderer. Moved System.createTexture() and hasGPU to System.renderer.
 - Added Texture.subTexture(), Texture.split(), for conveniently working with texture atlases.
 - Added Library.fromFlipbooks(), for support for non-Flump flipbook animations.
@@ -9,6 +11,8 @@ Be notified of new releases by joining the [mailing list].
 - Added Font.lineHeight.
 - Added flambe.util.Pool.
 - Added `-D flambe_transparent` for transparent canvas backgrounds, HTML only.
+- Renamed Graphics.draw(Sub)Image to Graphics.draw(Sub)Texture.
+- Renamed Manifest.build(Localized) to Manifest.fromAssets(Localized).
 - Right-click events are now passed to the game.
 - Implemented stage.lockOrientation() in HTML.
 - HTML asset loader improvements and fixes.
