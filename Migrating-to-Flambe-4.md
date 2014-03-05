@@ -10,5 +10,6 @@ There are a few breaking changes in Flambe 4, but they are all simple renames:
 | `Manifest.build`          | `Manifest.fromAssets` |
 | `Manifest.buildLocalized` | `Manifest.fromAssetsLocalized` |
 | `Mixer.newSound`          | `Mixer.createSound` |
+| `flambe.swf.PlayMovie`    | `flambe.script.PlayMovie` |
 
 These changes were made to make things more organized and consistent.
