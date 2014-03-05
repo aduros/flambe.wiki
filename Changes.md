@@ -4,18 +4,17 @@ Be notified of new releases by joining the [mailing list].
 
 - See [[Migrating to Flambe 4]] for step-by-step instructions to migrating your project.
 - Added Firefox OS platform target.
-- Added System.renderer. Moved System.createTexture() and hasGPU to System.renderer.
+- Added System.renderer.
 - Added Texture.subTexture(), Texture.split(), for conveniently working with texture atlases.
 - Added Library.fromFlipbooks(), for support for non-Flump flipbook animations.
 - Added Sprite.pointerIn/pointerOut signals.
 - Added TextSprite.letterSpacing/lineSpacing.
 - Added Font.lineHeight.
 - Added flambe.util.Pool.
-- Added flambe.sound.PlaySound.
+- Added an observable Playback.complete.
+- Added flambe.script.PlaySound.
 - Added `-D flambe_transparent` for transparent canvas backgrounds, HTML only.
-- Renamed Playback.ended to Playback.complete, changed it an observable Value<Bool>.
-- Renamed Graphics.draw(Sub)Image to Graphics.draw(Sub)Texture.
-- Renamed Manifest.build(Localized) to Manifest.fromAssets(Localized).
+- Added `-D flambe_disable_html_retina` to disable canvas DPI scaling.
 - Right-click events are now passed to the game.
 - Implemented stage.lockOrientation() in HTML.
 - HTML asset loader improvements and fixes.
@@ -23,6 +22,7 @@ Be notified of new releases by joining the [mailing list].
 - Newly formatted API documentation.
 - Minimum Flash version increased to 11.2.
 - Minimum AIR version increased to 4.0.
+- Added new code sample: https://github.com/aduros/flambe-demos/tree/master/shmup
 
 ### Flambe 3.1.2: Nov 7, 2013
 - Support the new Web Audio spec used by Firefox.
