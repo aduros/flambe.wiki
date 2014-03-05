@@ -1,6 +1,6 @@
 Be notified of new releases by joining the [mailing list].
 
-### Flambe 4.0.0: Unreleased
+### Flambe 4.0.0: Mar 5, 2014
 
 - See [[Migrating to Flambe 4]] for step-by-step instructions to migrating your project.
 - Added Firefox OS platform target.
