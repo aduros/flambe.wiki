@@ -9,7 +9,7 @@ See the [[installation guide|Installation]].
 [ [[images/space-date.png]] ](https://aduros.com/space-date)
 [ [[images/monster.png]] ](https://aduros.com/flambe/demos/monster)
 [ [[images/physics.png]] ](https://aduros.com/flambe/demos/physics)
-[ [[images/shooter.png]] ](https://aduros.com/flambe/demos/shooter)
+[ [[images/shooter.png]] ](https://aduros.com/flambe/demos/shmup)
 [ [[images/piratemark.png]] ](https://aduros.com/flambe/demos/piratemark)
 
 The source code for these samples and others are available in the [demo repository].
