@@ -31,12 +31,31 @@ This is a limited sample of the 150+ high performance, truly cross-platform game
 
 </td><td valign="top" width="400">
 
+    <h4>Coke Float</h4>
+    <h6>Published by Coca Cola</h6>
+    <img width="400" height="300" src="images/showcase/coke-float.png">
+    <br>Play in
+    <a href="http://www.ahhhhhhhhhhhhhhhhhhhhhhhhh.com/?flambe=flash"><b>Flash</b></a> or
+    <a href="http://www.ahhhhhhhhhhhhhhhhhhhhhhhhh.com/?flambe=html"><b>HTML5</b></a>
+    <br>Tags: Arcade, advergame
+
+</td></tr><tr><td valign="top" width="400">
+
     <h4>Fruitsnackia: Race to Hollywood</h4>
     <h6>Published by General Mills</h6>
     <img width="400" height="300" src="images/showcase/fruitsnackia.png">
     <br>Play in
     <a href="http://ads.nick.com/sponsors/2013/generalmills/fruitsnackia/game/"><b>Flash and HTML5</b></a>
     <br>Tags: Racing, advergame
+
+</td><td valign="top" width="400">
+
+    <h4>Win, Lose or Draw</h4>
+    <h6>Published by Disney</h6>
+    <img width="400" height="300" src="images/showcase/win-lose-draw.png">
+    <br>Play in
+    <a href="http://games.disney.com/disneychannel-win-lose-or-draw"><b>Flash and HTML5</b></a>
+    <br>Tags: Puzzle
 
 </td></tr><tr><td valign="top" width="400">
 
