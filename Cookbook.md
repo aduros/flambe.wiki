@@ -98,12 +98,3 @@ be added to an entity to give it some scripted behavior.
     entity.add(script);
 ```
 
-# Advanced
-
-## Localization
-
-Coming soon.
-
-## Deployment tips
-
-Coming soon.
