@@ -1,5 +1,7 @@
 This guide will walk you through installing and setting up Flambe.
 
+There's also a [video tutorial](https://www.youtube.com/watch?v=Q0eMZCQjhf4) by Jeremy McCurdy which goes into great detail about setting up Flambe from scratch and developing a simple project.
+
 ## Requirements
 
 - [Haxe] 3 or higher.
