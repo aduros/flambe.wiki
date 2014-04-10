@@ -98,6 +98,24 @@ This is a limited sample of the 150+ high performance, truly cross-platform game
 
 </td></tr><tr><td valign="top" width="400">
 
+    <h4>My Little Pony: Restore the Elements of Magic</h4>
+    <h6>Published by Hasbro</h6>
+    <img width="400" height="300" src="images/showcase/mlp2.png">
+    <br>Play in
+    <a href="http://www.hasbro.com/mylittlepony/en_US/play/details.cfm?R=B8E1B856-5056-9047-F526-D3425A63E169:en_US"><b>HTML5</b></a>
+    <br>Tags: Adventure
+
+</td><td valign="top" width="400">
+
+    <h4>My Little Pony: Magical Match Three</h4>
+    <h6>Published by Hasbro</h6>
+    <img width="400" height="300" src="images/showcase/mlp1.png">
+    <br>Play in
+    <a href="http://www.hasbro.com/mylittlepony/en_US/play/details.cfm?R=0CCC3F72-5056-9047-F5E5-AC0CC7E5768E:en_US"><b>HTML5</b></a>
+    <br>Tags: Puzzle
+
+</td></tr><tr><td valign="top" width="400">
+
     <h4>Dora's Magic Land Adventure</h4>
     <h6>Published by Nick Jr.</h6>
     <img width="400" height="300" src="images/showcase/magic-land.png">
