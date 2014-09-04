@@ -1,5 +1,15 @@
 Be notified of new releases by joining the [mailing list].
 
+### Flambe 4.1.0: Unreleased
+
+- Added Component.onStart, onStop.
+- Added Entity.getFromParents, getFromChildren.
+- Added disposeFiles() methods to Library, EmitterMold, Font.
+- Added System.renderer.maxTextureSize.
+- Added BlendMode.Multiply and Screen.
+- Added password field to Android and iOS signing options in flambe.yaml.
+- Added `flambe haxe-flags` and `--haxe-server`, for IDE authors.
+
 ### Flambe 4.0.0: Mar 5, 2014
 
 - See [[Migrating to Flambe 4]] for step-by-step instructions to migrating your project.
