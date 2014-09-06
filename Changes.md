@@ -1,6 +1,6 @@
 Be notified of new releases by joining the [mailing list].
 
-### Flambe 4.1.0: Unreleased
+### Flambe 4.1.0: Sep 6, 2014
 
 - Added Component.onStart, onStop.
 - Added Entity.getFromParents, getFromChildren.
