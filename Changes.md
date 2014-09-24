@@ -2,6 +2,7 @@ Be notified of new releases by joining the [mailing list].
 
 ### Flambe 4.1.0: Sep 6, 2014
 
+- **This release requires Haxe 3.1.3.**
 - Added Component.onStart, onStop.
 - Added Entity.getFromParents, getFromChildren.
 - Added disposeFiles() methods to Library, EmitterMold, Font.
