@@ -1,4 +1,4 @@
-Wafl is Flambe's thin wrapper around [waf], a quick and robust build tool.
+_**Notice**: This tool [has been removed](https://groups.google.com/forum/#!topic/flambe/RqA6pG4-BJE), `flambe` command is the only supported build tool._
 
 Projects are *configured* by running `wafl configure OPTIONS`. The main Flambe
 option is --debug, which adds runtime checks useful for development and disables
