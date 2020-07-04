@@ -4,7 +4,7 @@ There's also a [video tutorial](https://www.youtube.com/watch?v=Q0eMZCQjhf4) by 
 
 ## Requirements
 
-- [Haxe] 3 or higher (only work haxe 3.1.1 with flambe 4.1), not support haxe 4.x
+- [Haxe] only work haxe 3.1.1 with flambe 4.1, not support haxe 4.x
 
 - [NodeJS] 0.8 or higher, Flambe's build tool is written in Node. On Windows,
   you may need to reboot after this step.
